@@ -1,6 +1,6 @@
 cask "screen-cut" do
-  version "0.1.0"
-  sha256 "c04841b0e679c5af0a87a0f1cc79e2ac097d2d9a46b9a22db6aca17e2c022c63"
+  version "0.1.1"
+  sha256 "be09c411634d9abe9d1bcba09a5a3a3d023a752d4cc6bfc560be0a8aef4a09af"
 
   url "https://github.com/jieci0825/screen-cut/releases/download/v#{version}/screen-cut-#{version}-arm64.dmg"
   name "Screen Cut"
